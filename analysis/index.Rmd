@@ -1,5 +1,5 @@
 ---
-title: "Home"
+title: "IFN-y"
 site: workflowr::wflow_site
 output:
   workflowr::wflow_html:
@@ -9,3 +9,14 @@ editor_options:
 ---
 
 Welcome to my research website.
+
+[RNA Correlation Heat Map](https://johndhurley.github.io/CrossSpecies_IFNy/RNA_CorrelationHeatMap_Ensemble.html)
+
+[RNA PCA](https://johndhurley.github.io/CrossSpecies_IFNy/RNA_PCA_Ensemble.html)
+
+[RNA DGE](https://johndhurley.github.io/CrossSpecies_IFNy/RNA_DGE_Interactions.html)
+
+
+
+
+wflow_publish("analysis/Index.Rmd")
