@@ -897,7 +897,7 @@ total_reads_df <- RNA_fc %>%
   left_join(RNA_Metadata, by = c("Sample" = "SampleName"))
 ```
 
-```{r RNASeq_FeatureCounts_Cor_RMG0}
+```{r RNASeq_FeatureCounts_Cor_RMG0_1}
 ######Cor_HeatMap####
 Cor_RNA_log2cpm <- cor(RNA_log2cpm, method = "spearman")
 individual <- RNA_Metadata$Individual
@@ -918,7 +918,7 @@ rownames(Cor_metadata) <- Cor_metadata$sample_cor
 
 ```
 
-```{r RNASeq_FeatureCounts_HeatMap_RMG0,fig.height=10,fig.width=10}
+```{r RNASeq_FeatureCounts_HeatMap_RMG0_1,fig.height=10,fig.width=10}
 print(
   pheatmap(Cor_RNA_log2cpm,
          fontsize_row = 5,
@@ -931,7 +931,7 @@ print(
 )
 ```
 
-```{r RNASeq_FeatureCounts_Cor_RMG0}
+```{r RNASeq_FeatureCounts_Cor_RMG0_2}
 ######Cor_HeatMap####
 Cor_Filt_RMG0_RNA_log2cpm <- cor(Filt_RMG0_RNA_log2cpm, method = "spearman")
 individual <- RNA_Metadata$Individual
@@ -952,7 +952,7 @@ rownames(Cor_metadata) <- Cor_metadata$sample_cor
 
 ```
 
-```{r RNASeq_FeatureCounts_HeatMap_RMG0,fig.height=10,fig.width=10}
+```{r RNASeq_FeatureCounts_HeatMap_RMG0_2,fig.height=10,fig.width=10}
 print(
   pheatmap(Cor_Filt_RMG0_RNA_log2cpm,
          fontsize_row = 5,
@@ -968,7 +968,7 @@ print(
 
 
 ```{r RNASeq_FeatureCounts_RMG0_No4_RUV, include = FALSE}
-filt_gene_list <- rownames(Filt_RMG0_RNA_log2cpm_NoD4)
+filt_gene_list <- rownames(RNA_log2cpm)
 #14745
 length(filt_gene_list)
 
