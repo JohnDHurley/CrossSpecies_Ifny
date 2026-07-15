@@ -81,7 +81,7 @@ Unfiltered IFNy RNA-Seq Log2CPM")
 ```
 
 
-```{r RNA_RMG0_PCA_PC1_PC2, fig.height=6,fig.width=8}
+```{r RNA_RMG0_PCA_PC1_PC2_1, fig.height=6,fig.width=8}
 Filt_RMG0_RNA_log2cpm <-data.frame(Filt_RMG0_RNA_log2cpm)
 prcomp_Filt_RMG0_RNA <- prcomp(t(Filt_RMG0_RNA_log2cpm), scale=FALSE, center = TRUE)
 prcomp_Filt_RMG0_RNA_meta <- prcomp_Filt_RMG0_RNA$x %>% cbind(., RNA_Metadata)
@@ -111,7 +111,7 @@ Row Means > 0")
 ```
 
 
-```{r RNA_RMG0_PCA_PC1_PC2, fig.height=6,fig.width=8}
+```{r RNA_RMG0_PCA_PC1_PC2_2, fig.height=6,fig.width=8}
 Filt_RMG0_RNA_log2cpm <-data.frame(Filt_RMG0_RNA_log2cpm)
 prcomp_Filt_RMG0_RNA <- prcomp(t(Filt_RMG0_RNA_log2cpm), scale=FALSE, center = TRUE)
 prcomp_Filt_RMG0_RNA_meta <- prcomp_Filt_RMG0_RNA$x %>% cbind(., RNA_Metadata)
@@ -144,6 +144,6 @@ Row Means > 0")
 
 # git -> commit all changes
 # git -> push
-# wflow_publish("analysis/RNA_PCA_Ensemble.Rmd")
+wflow_publish("analysis/RNA_PCA_Ensemble.Rmd")
 
 ```
